@@ -15,14 +15,14 @@ spec:
     spec:
       containers:
         - name: web
-          image: ghcr.io/halimaalem31-ai/shop:aa0500f
+          image: ghcr.io/halimaalem31-ai/shop:400923e
           ports:
             - containerPort: 8000
           env:
             - name: REDIS_HOST
               value: redis
             - name: VERSION
-              value: "aa0500f"
+              value: "400923e"
 ---
 apiVersion: v1
 kind: Service
